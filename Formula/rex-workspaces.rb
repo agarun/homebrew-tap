@@ -1,27 +1,27 @@
 class RexWorkspaces < Formula
   desc "Start, stop and restart project workspaces in Rex"
   homepage "https://github.com/agarun/rex-workspaces"
-  version "0.2.2"
+  version "0.3.0"
 
   base = "https://github.com/agarun/rex-workspaces/releases/download/v#{version}"
   on_macos do
     on_arm do
       url "#{base}/rex-workspaces-aarch64-apple-darwin.tar.gz"
-      sha256 "d9af4263a3e65767d196231c24d5f76f3ed19780157ae131721b5f7801c5803d"
+      sha256 "0909df117e0393a37ba804b04eb01fe422f4a029b4f0cba9c6677eae70956a08"
     end
     on_intel do
       url "#{base}/rex-workspaces-x86_64-apple-darwin.tar.gz"
-      sha256 "c538cd86b41325b72a91a6c0bafb77fa410a0dd458f86137ba60706c30f21053"
+      sha256 "17e086b8c6fa06b4160aa6c7d81de5810ea60aa7efaa7e78542246821f415ca8"
     end
   end
   on_linux do
     on_arm do
       url "#{base}/rex-workspaces-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7fc1bde5ae362a7e5f82edd9e687810eaa82fff9e49efeb220b3b2efb6786f45"
+      sha256 "906701b659b3d23448e8fc8ea431bcbad415115a9eb2ea60f77d8d4fa1bbe9e3"
     end
     on_intel do
       url "#{base}/rex-workspaces-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6af693c8b9c07f7bc653ee7a3d7d7ff14f1834368fcf41f0e0fb3245d14753dc"
+      sha256 "a0e3de53a296180e01242b6964dbd411eec2f1c114bbcfac9b9c2a7bff89912d"
     end
   end
 
